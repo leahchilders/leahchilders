@@ -18,5 +18,6 @@ Python · Julia · JAX / numba · NumPy / SciPy · Next.js / Supabase · SQL · 
 ### Elsewhere
 - [Portfolio](https://leahchilders-portfolio.vercel.app) 
 - [LinkedIn](https://www.linkedin.com/in/leahchilders/)
-- [Google Scholar](https://scholar.google.com/citations?user=2IasHmwAAAAJ&hl=en) 
+- [Google Scholar](https://scholar.google.com/citations?user=2IasHmwAAAAJ&hl=en)
+
 📫 leahchilders6745@gmail.com
