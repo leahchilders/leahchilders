@@ -1,16 +1,22 @@
-## Hi there 👋
+# Hi, I'm Leah!
 
-<!--
-**leahchilders/leahchilders** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Applied Math **PhD candidate at Penn State** (graduating Fall 2026).
 
-Here are some ideas to get you started:
+### Research
+Optimal antibiotic dosing & AMR through dynamical-systems and PK/PD modeling. First-author paper in *Journal of Biological Dynamics* (2026); a second, on a new efficacy metric, in submission preparation, and two others in drafting stages.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Research includes both analytic and numerical results; I focus primarily on custom computational tools for the problems I solve, built in whatever ecosystem makes the most sense. Currently that main ecosystem is Julia for high-performance scientific computing, though I am also fluent in Python, Matlab, and R.
+
+### Selected Projects
+- **NeurAllegro:** a deterministic MusicXML --> token tokenizer/encoder for music *notation*, the layer most music-AI discards by working in MIDI.
+- **LearnFlow:** rethinking the gradebook beyond numerical/rubric grading, built with Penn State faculty input
+- Small research tools I open-source when they're useful (e.g. `cherry-pick-scatterpoints`).
+
+### Tools
+Python · Julia · JAX / numba · NumPy / SciPy · Next.js / Supabase · SQL · Matlab / R
+
+### Elsewhere
+[Portfolio](https://leahchilders-portfolio.vercel.app) 
+[LinkedIn](https://www.linkedin.com/in/leahchilders/)
+[Google Scholar](https://scholar.google.com/citations?user=2IasHmwAAAAJ&hl=en) 
+📫 leahchilders6745@gmail.com
