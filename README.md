@@ -16,7 +16,7 @@ Research includes both analytic and numerical results; I focus primarily on cust
 Python · Julia · JAX / numba · NumPy / SciPy · Next.js / Supabase · SQL · Matlab / R
 
 ### Elsewhere
-[Portfolio](https://leahchilders-portfolio.vercel.app) 
-[LinkedIn](https://www.linkedin.com/in/leahchilders/)
-[Google Scholar](https://scholar.google.com/citations?user=2IasHmwAAAAJ&hl=en) 
+- [Portfolio](https://leahchilders-portfolio.vercel.app) 
+- [LinkedIn](https://www.linkedin.com/in/leahchilders/)
+- [Google Scholar](https://scholar.google.com/citations?user=2IasHmwAAAAJ&hl=en) 
 📫 leahchilders6745@gmail.com
