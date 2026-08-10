@@ -14,7 +14,7 @@ Research includes both analytic and numerical results; I focus primarily on cust
 - Small research tools I open-source when they're useful (e.g. `cherry-pick-scatterpoints`).
 
 ### Tools
-Python · Julia · JAX / numba · NumPy / SciPy · Next.js / Supabase · SQL · Matlab / R
+Python · Julia / JAX · numba / NumPy · SciPy / Next.js / Supabase · SQL / Matlab · R
 
 ### Elsewhere
 - [Portfolio](https://leahchilders-portfolio.vercel.app) 
