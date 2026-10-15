@@ -9,6 +9,7 @@ Research includes both analytic and numerical results; I focus primarily on cust
 
 ### Selected Projects
 - **NeurAllegro:** a deterministic MusicXML --> token tokenizer/encoder for music *notation*, the layer most music-AI discards by working in MIDI.
+- **Music ML rewards for composition:** accompanying RL work for the above
 - **LearnFlow:** rethinking the gradebook beyond numerical/rubric grading, built with Penn State faculty input
 - **Boids w/ Disease Dynamics:** flocking simulations (boid) adorned with compartmental epidemic models (SIR-type); multiscale modeling
 - Small research tools I open-source when they're useful (e.g. `cherry-pick-scatterpoints`).
